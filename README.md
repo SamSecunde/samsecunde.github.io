@@ -1,5 +1,7 @@
 Developr Jekyll was used as the basis for my website.
+
 AI was used to edit the formatting and repo organization of the theme.
+
 Learn more about Developer Jekyll below.
 
 
