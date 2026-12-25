@@ -1243,3 +1243,5 @@ footer {
 .powered strong { display: block; font-size: 0.95rem; font-weight: normal; color: #ff7601; }
 .powered:hover { text-decoration: none; }
 @media (max-width: 420px) { .powered strong { font-size: 0.8rem; } }
+
+#progress-bar, .progressline { display: none !important; }
