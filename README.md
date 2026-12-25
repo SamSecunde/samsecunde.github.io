@@ -1,3 +1,8 @@
+Developr Jekyll was used as the basis for my website.
+AI was used to edit the formatting and repo organization of the theme.
+Learn more about Developer Jekyll below.
+
+
 ### devlopr-jekyll - A Beautiful Jekyll Theme Built for Developers
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
 [![All Contributors](https://img.shields.io/badge/all_contributors-14-orange.svg?style=flat-square)](#contributors-)
