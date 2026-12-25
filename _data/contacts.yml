@@ -1,0 +1,24 @@
+# Your links. They appear in the grey box on every page and on the About page.
+# Copy a block to add one. Remove the # to turn an example on.
+# icon:  a free Font Awesome icon (fab = brand logo, fas = general)
+# image: or your own icon file, put in assets/img/icons/
+
+- name: GitHub
+  link: https://github.com/SamSecunde
+  icon: fab fa-github
+
+- name: itch.io
+  link: https://samdev29.itch.io
+  image: itch.svg
+
+# - name: LinkedIn
+#   link: https://linkedin.com/in/your-name
+#   icon: fab fa-linkedin-in
+
+# - name: Instagram
+#   link: https://instagram.com/your-name
+#   icon: fab fa-instagram
+
+# - name: Email
+#   link: mailto:you@example.com
+#   icon: fas fa-envelope

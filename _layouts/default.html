@@ -1,0 +1,22 @@
+---
+layout: compress
+---
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+{%- include head.html -%}
+<body>
+  {%- include header.html -%}
+  <div class="main-container">
+    {{ content }}
+  </div>
+  <div class="contact-box">
+    <h3>Contact me</h3>
+    {%- include contacts.html -%}
+  </div>
+  {%- include footer.html -%}
+  <script>
+    var nanobar = new Nanobar({ classname: 'progressline', id: 'my-id' });
+    nanobar.go(100);
+  </script>
+</body>
+</html>

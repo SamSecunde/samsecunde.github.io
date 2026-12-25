@@ -1,0 +1,18 @@
+---
+layout: default
+---
+{% assign r = site.data.resume %}
+<div class="container">
+  <div class="card page-card">
+    <h1 class="card-title">Resume</h1>
+    {% if r.pdf %}<p><a class="btn btn-warning" href="{{ '/assets/' | append: r.pdf | relative_url }}">Download PDF</a></p>{% endif %}
+    {% unless r.experience or r.education or r.skills or r.pdf %}<p>Coming soon.</p>{% endunless %}
+    {% if r.experience %}<h2>Experience</h2>{% for e in r.experience %}
+    <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+    {% endfor %}{% endif %}
+    {% if r.education %}<h2>Education</h2>{% for e in r.education %}
+    <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+    {% endfor %}{% endif %}
+    {% if r.skills %}<h2>Skills</h2><ul>{% for s in r.skills %}<li>{{ s }}</li>{% endfor %}</ul>{% endif %}
+  </div>
+</div>

@@ -1,0 +1,10 @@
+# Your pictures, shown in this order.
+# 1. Put the picture in assets/img/gallery/
+# 2. Add two lines below with its exact file name and a caption.
+
+- image: mountains/1.jpg
+  caption: Demo picture 1
+- image: mountains/2.jpg
+  caption: Demo picture 2
+- image: mountains/3.jpg
+  caption: Demo picture 3

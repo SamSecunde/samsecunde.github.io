@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="container">
+  <h1 class="card-title page-title">Projects</h1>
+  {% for p in site.data.projects %}
+  <div class="card project">
+    <div class="row">
+      {% if p.image %}
+      <div class="col-md-5">
+        <img class="project-shot" src="{{ '/assets/img/projects/' | append: p.image | relative_url }}" alt="{{ p.title }}">
+      </div>
+      {% endif %}
+      <div class="col-md">
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.description }}</p>
+        {% if p.link %}<p><a href="{{ p.link }}">{{ p.link_text | default: p.link }}</a></p>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>

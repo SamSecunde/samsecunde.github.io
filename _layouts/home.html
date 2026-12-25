@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<script>
+  $(document).ready(function() {
+    $("#typewriteText").typewrite({ actions: [{ type: {{ site.typewrite-text | jsonify }} }] });
+  });
+</script>
+{%- include hero.html -%}

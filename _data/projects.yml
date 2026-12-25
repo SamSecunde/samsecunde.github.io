@@ -1,0 +1,9 @@
+# Your projects. Copy a block to add another one.
+# image is optional: put the file in assets/img/projects/ and write its exact name
+# (capital letters matter), for example  image: cyberbomb.png
+
+- title: CyberBomb
+  description: Add a short description of the game here.
+  link: https://samdev29.itch.io/cyberbomb
+  link_text: Play on itch.io
+  image:

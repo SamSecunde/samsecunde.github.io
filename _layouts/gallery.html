@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<div class="container">
+  <div class="card page-card">
+    <h1 class="card-title">Gallery</h1>
+    <div id="gallery" class="photo-grid">
+      {% for p in site.data.gallery %}
+      {% assign src = '/assets/img/gallery/' | append: p.image | relative_url %}
+      <figure>
+        <a class="photo" href="{{ src }}" data-sub-html="{{ p.caption | escape }}"><img src="{{ src }}" alt="{{ p.caption | escape }}"></a>
+        <figcaption>{{ p.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+<script>
+  $(function() { $("#gallery").lightGallery({ selector: '.photo', thumbnail: false }); });
+</script>

@@ -1,0 +1,5 @@
+<p class="contacts">
+  {% for c in site.data.contacts %}
+  <a href="{{ c.link }}">{% if c.image %}<img src="{{ '/assets/img/icons/' | append: c.image | relative_url }}" alt="">{% else %}<i class="{{ c.icon }}"></i>{% endif %}<span>{{ c.name }}</span></a>
+  {% endfor %}
+</p>

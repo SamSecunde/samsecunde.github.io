@@ -1,0 +1,12 @@
+# The buttons on the home page.
+# text: what the button says
+# link: a page on your site (like /projects/) or a full address (https://...)
+# style: btn-warning is the yellow one, btn-default is the plain one
+
+- text: Get Started
+  link: /projects/
+  style: btn-warning
+
+- text: What's New
+  link: /blog/
+  style: btn-default

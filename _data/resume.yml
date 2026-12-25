@@ -1,0 +1,18 @@
+# Your resume. Remove the # in front of a line to use it. Empty sections stay hidden.
+# For a download button, put your PDF in assets/ and write its name here:
+pdf:
+
+experience:
+# - title: Treasurer
+#   place: Name of your club
+#   dates: 2026 - present
+#   description: What you do there.
+
+education:
+# - title: Your degree
+#   place: Your school
+#   dates: Expected 2028
+
+skills:
+# - Godot 4
+# - GDScript

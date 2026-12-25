@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="container">
+  <div class="row">
+    <div class="col-lg-4">
+      <div class="card" id="profile-card">
+        <img src="{{ '/assets/img/' | append: site.author_logo | relative_url }}" class="profile-img" alt="{{ site.author }}" />
+        <h1 class="profile-name">{{ site.author }}</h1>
+        <p class="profile-bio">{{ site.subtitle | newline_to_br }}</p>
+        {%- include contacts.html -%}
+        {% if site.author_location %}<h6><i class="fas fa-map-marker-alt"></i> {{ site.author_location }}</h6>{% endif %}
+      </div>
+    </div>
+    <div class="col-lg-8">
+      <div class="card page-card">
+        <h1 class="card-title">About</h1>
+        {{ content }}
+      </div>
+    </div>
+  </div>
+</div>
