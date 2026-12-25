@@ -1,8 +1,6 @@
-Developr Jekyll was used as the basis for my website. Learn more about Developer Jekyll below.
+[Developr Jekyll was used as the basis for my website. Learn more about Developer Jekyll below.]
 
-AI was used to edit the formatting and repo organization of the theme.
-
-
+[AI was used to edit the formatting and repo organization of the theme.]
 
 
 ### devlopr-jekyll - A Beautiful Jekyll Theme Built for Developers
