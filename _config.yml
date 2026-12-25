@@ -26,7 +26,7 @@ urls:
 author: Sam Secunde
 author_logo: profile.png          # your photo, in assets/img/
 author_location: Hoboken, NJ
-hero_cover_img: sample_cover.jpg  # home page background, in assets/img/
+hero_cover_img: motherboard.jpg  # home page background, in assets/img/
 typewrite-text: Game Developer, Club Treasurer, Computer Enthusiast
 
 
