@@ -47,12 +47,12 @@ ol, ul {
 
 /* Progress bar */
 .progressline .bar {
-    background: #f69801;
+    background: #8aea92; //prev #f69801
 }
 
 /* On scroll progress bar */
 #progress-bar {
-    background: linear-gradient(to right, #f69801 var(--progress), transparent 0);
+    background: linear-gradient(to right, #8aea92 var(--progress), transparent 0); //prev #f69801
     height: 5px;
     position: fixed;
     width: 100%;
@@ -176,7 +176,7 @@ header {
 }
 
 .navbar-dark .navbar-brand {
-    color: #ff7601 !important;
+    color: #8aea92 !important; //prev ##ff7601 
 }
 .navbar-dark .navbar-nav .nav-link {
     color: var(--nav-link-color) !important;
@@ -285,7 +285,7 @@ header {
         position: absolute;
         top: 10%;
         width: 100%;
-        color: #f69801;
+        color: #8aea92; //prev #f69801
         background: rgba(0, 0, 0, 0);
         font-size: 30px;
         font-weight: 300;
@@ -1240,7 +1240,7 @@ footer {
 .contacts img { width: 1.1em; height: 1.1em; }
 .powered { margin-left: auto; padding-right: 8px; text-align: right; line-height: 1.15; font-weight: normal; }
 .powered span { display: block; font-size: 0.75rem; color: var(--nav-link-color); }
-.powered strong { display: block; font-size: 0.95rem; font-weight: normal; color: #ff7601; }
+.powered strong { display: block; font-size: 0.95rem; font-weight: normal; color: #8aea92; } //prev #ff7601
 .powered:hover { text-decoration: none; }
 @media (max-width: 420px) { .powered strong { font-size: 0.8rem; } }
 
