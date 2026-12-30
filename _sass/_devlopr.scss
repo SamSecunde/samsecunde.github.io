@@ -77,7 +77,8 @@ body {
     overflow-x:hidden;
     overflow-y:scroll;
 
-	background-image: url('/assets/img/motherboard5.jpg');
+	background-image: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url('/assets/img/motherboard5.jpg');
+    background-size: cover;
 	background-size: cover;
     background-position: center;
     background-attachment: fixed;
