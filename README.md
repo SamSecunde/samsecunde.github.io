@@ -2,6 +2,8 @@ Developr Jekyll was used as the basis for my website. Learn more about Developer
 
 AI was used to edit the formatting and repo organization of the theme.
 
+Credit to geralt on pixabay for [![Abstract Binary Background](https://pixabay.com/illustrations/binary-code-binary-binary-system-4437421/)]
+
 
 ### devlopr-jekyll - A Beautiful Jekyll Theme Built for Developers
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
