@@ -14,9 +14,9 @@ urls:
     url: /
   - text: about_me
     url: /about/
-  - text: resume
+  - text: my_resume
     url: /resume/
-  - text: projects
+  - text: my_projects
     url: /projects/
   - text: my_blog
     url: /blog/
