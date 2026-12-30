@@ -11,7 +11,7 @@ html {
     --nav-link-color: #ffffff; //prev rgba(255, 255, 255, .5)
     --search-color: #FF7901;
     --bold-color: rgb(188, 188, 188);
-    --box-background-color: #0d1b2a; //prev hsl(0, 0%, 20%)
+    ---background-color: #0d1b2a; //prev hsl(0, 0%, 20%)
     --highlight-color: hsl(0, 0%, 60%);
     --light-border-color: hsl(0, 0%, 30%);
     --light-text-color: rgb(199, 199, 204);
@@ -168,7 +168,7 @@ header {
     padding-left: 15%;
     padding-right: 15%;
     background-color: var(--main-background-color) !important;
-    box-shadow: #000 0px 0px 8px;
+    box-shadow: #000 0px 6px 24px 8px;
 }
 
 #navbar-hamburger, #navbar-search{
