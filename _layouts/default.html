@@ -6,14 +6,16 @@ layout: compress
 {%- include head.html -%}
 <body>
   {%- include header.html -%}
-  <div class="main-container">
+<div class="main-container" style="min-height: 70vh;">
     {{ content }}
   </div>
-  <div class="contact-box">
-    <h3>Contact me</h3>
-    {%- include contacts.html -%}
+  <div style="background: var(--main-background-color); padding-top: 40px; display: flow-root;">
+    <div class="contact-box">
+      <h3>Contact me</h3>
+      {%- include contacts.html -%}
+    </div>
+    {%- include footer.html -%}
   </div>
-  {%- include footer.html -%}
   <script>
     var nanobar = new Nanobar({ classname: 'progressline', id: 'my-id' });
     nanobar.go(100);
