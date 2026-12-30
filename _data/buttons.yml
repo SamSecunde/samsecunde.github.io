@@ -3,10 +3,10 @@
 # link: a page on your site (like /projects/) or a full address (https://...)
 # style: btn-warning is the yellow one, btn-default is the plain one
 
-- text: Projects
+- text: My Projects
   link: /projects/
   style: btn-warning
 
-- text: Resume
+- text: My Resume
   link: /resume/
   style: btn-default
