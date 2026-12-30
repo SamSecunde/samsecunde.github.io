@@ -8,10 +8,10 @@ $text-width: 650px;
 
 html {
     --nav-color: #000000; //previously #131313
-    --nav-link-color: #80aea0; //prev rgba(255, 255, 255, .5)
+    --nav-link-color: rgba(255, 255, 255, .5); //prev rgba(255, 255, 255, .5)
     --search-color: #FF7901;
     --bold-color: rgb(188, 188, 188);
-    --box-background-color: #363635; //prev hsl(0, 0%, 20%)
+    --box-background-color: hsl(0, 0%, 20%); //prev hsl(0, 0%, 20%)
     --highlight-color: hsl(0, 0%, 60%);
     --light-border-color: hsl(0, 0%, 30%);
     --light-text-color: rgb(199, 199, 204);
@@ -24,7 +24,7 @@ html {
     --social-link-color: #ffffff;
     --card-background-color: rgb(54, 54, 53); //previously 32, 32, 34
     --newsletter-background-color: #363635; //previously #222324
-    --button-background-color: #592e83; //prev just #111???
+    --button-background-color: #111; //prev just #111???
 }
 
 html,
