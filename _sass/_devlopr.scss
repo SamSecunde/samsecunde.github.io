@@ -180,7 +180,6 @@ header {
 }
 .navbar-dark .navbar-nav .nav-link {
     color: var(--nav-link-color) !important;
-	font-size: 0.98rem;
 }
 .navbar-dark .navbar-toggler {
     border-color:transparent !important;
@@ -1252,5 +1251,7 @@ footer {
 
 .btn-warning { background-color: #8aea92 !important; border-color: #8aea92 !important; color: #000 !important; }
 
-.navbar-nav { margin-left: 0px !important; }
+.navbar-nav { margin-left: -5px !important; }
 .powered { white-space: nowrap; flex-shrink: 0; }
+
+.navbar-nav .nav-link { font-size: 0.97rem !important; }
