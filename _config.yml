@@ -14,11 +14,11 @@ urls:
     url: /
   - text: about_me
     url: /about/
-  - text: my_resume
-    url: /resume/
   - text: my_projects
     url: /projects/
-  - text: my_blog
+  - text: my_resume
+    url: /resume/
+  - text: blog_posts
     url: /blog/
   - text: picture_gallery
     url: /gallery/
