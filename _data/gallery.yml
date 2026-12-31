@@ -3,7 +3,7 @@
 # 2. Add two lines below with its exact file name and a caption.
 
 - image: gallery6.jpg
-  caption: Yes, and it's even shorter: the gallery page already adds assets/img/gallery/ for you, so you only write the filename. Writing gallery/pic1.jpg would look for gallery/gallery/pic1.jpg.Move your pictures out of mountains into gallery:
+  caption: Yes, and it's even shorter the gallery page already adds assetsimggallery for you, so you only write the filename. Yes, and it's even shorter the gallery page already adds assetsimggallery for you, so you only write the filename. 
   
 - image: gallery5.jpg
   caption: Demo picture 2
