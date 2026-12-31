@@ -23,7 +23,7 @@ urls:
   - text: picture_gallery
     url: /gallery/
 
-author: Samuel Secunde
+author: Sam Secunde
 author_logo: samprofile3.png          # your photo, in assets/img/
 author_location: Hoboken, NJ
 hero_cover_img: motherboard4.jpg  # home page background, in assets/img/
