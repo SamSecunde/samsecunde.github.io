@@ -6,6 +6,9 @@ layout: default
   <div class="card page-card">
     <h1 class="card-title">Resume</h1>
     {% if r.pdf %}<p><a class="btn btn-warning" href="{{ '/assets/' | append: r.pdf | relative_url }}">Download PDF</a></p>{% endif %}
+    
+    {% if r.pdf %}<iframe src="{{ '/assets/' | append: r.pdf | relative_url }}" title="Resume" style="width: 100%; height: 900px; border: 0;"></iframe>{% endif %}
+    
     {% unless r.experience or r.education or r.skills or r.pdf %}<p>Coming soon.</p>{% endunless %}
     {% if r.experience %}<h2>Experience</h2>{% for e in r.experience %}
     <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
