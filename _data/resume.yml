@@ -1,6 +1,6 @@
 # Your resume. Remove the # in front of a line to use it. Empty sections stay hidden.
 # For a download button, put your PDF in assets/ and write its name here:
-pdf:
+pdf: resume.pdf
 
 experience:
 # - title: Treasurer
