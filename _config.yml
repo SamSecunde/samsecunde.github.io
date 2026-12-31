@@ -18,10 +18,10 @@ urls:
     url: /projects/
   - text: my_resume
     url: /resume/
-  - text: blog_posts
-    url: /blog/
   - text: picture_gallery
     url: /gallery/
+  - text: blog_posts
+    url: /blog/
 
 author: Sam Secunde
 author_logo: samprofile3.png          # your photo, in assets/img/
