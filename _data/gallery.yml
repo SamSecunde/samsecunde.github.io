@@ -3,19 +3,19 @@
 # 2. Add two lines below with its exact file name and a caption.
 
 - image: gallery6.jpg
-  caption: Yes, and it's even shorter the gallery page already adds assetsimggallery for you, so you only write the filename. Yes, and it's even shorter the gallery page already adds assetsimggallery for you, so you only write the filename. 
+  caption: An unreal engine and blender showcase for SGDC's 2nd game development workshop
   
 - image: gallery5.jpg
-  caption: Demo picture 2
+  caption: An godot engine showcase for SGDC's 2nd game development workshop
   
 - image: gallery4.jpg
-  caption: Demo picture 3
+  caption: SGDC's alumni speaker and panel event with the CEO of Starfish Studios CJ Timmoneri
 
-- image: gallery3.jpg
-  caption: Demo picture 1
+#- image: gallery3.jpg
+#  caption: Stevens Computer Science Club competition winners photoshoot
   
 - image: gallery2.jpg
-  caption: Demo picture 2
+  caption: The Arcadia Collective Games team working together
   
 - image: gallery1.jpg
-  caption: Demo picture 3
+  caption: Stevens Computer Science Club introduction event during club expo
