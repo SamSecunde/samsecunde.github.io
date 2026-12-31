@@ -2,9 +2,20 @@
 # 1. Put the picture in assets/img/gallery/
 # 2. Add two lines below with its exact file name and a caption.
 
-- image: mountains/1.jpg
+- image: mountains/gallery6.jpg
   caption: Demo picture 1
-- image: mountains/2.jpg
+  
+- image: mountains/gallery5.jpg
   caption: Demo picture 2
-- image: mountains/3.jpg
+  
+- image: mountains/gallery4.jpg
+  caption: Demo picture 3
+
+- image: mountains/gallery3.jpg
+  caption: Demo picture 1
+  
+- image: mountains/gallery2.jpg
+  caption: Demo picture 2
+  
+- image: mountains/gallery1.jpg
   caption: Demo picture 3
