@@ -3,16 +3,16 @@
 pdf: resume.pdf
 
 experience:
-# - title: Treasurer
-#   place: Name of your club
-#   dates: 2026 - present
-#   description: What you do there.
+ - title: Treasurer
+   place: Name of your club
+   dates: 2026 - present
+   description: What you do there.
 
 education:
-# - title: Your degree
-#   place: Your school
-#   dates: Expected 2028
+ - title: Your degree
+   place: Your school
+   dates: Expected 2028
 
 skills:
-# - Godot 4
-# - GDScript
+ - Godot 4
+ - GDScript
