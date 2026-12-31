@@ -1241,7 +1241,7 @@ footer {
 .main-container, .container-fluid { padding-top: 30px; }
 @media (max-width: 600px) { .photo-grid { grid-template-columns: 1fr; } }
 .contact-box { background: var(--newsletter-background-color); text-align: center; padding: 40px 20px; margin: 40px 15px 20px; }
-.contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 16px; }
+.contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 16px; }
 .contacts a { display: inline-flex; align-items: center; gap: 8px; color: var(--social-link-color); }
 .contacts img { width: 1.1em; height: 1.1em; }
 .powered { margin-left: auto; padding-right: 8px; text-align: right; line-height: 1.15; font-weight: normal; }
