@@ -1,18 +1,18 @@
 experience:
   - title: Treasurer
     logo: SGDC.png
-    place: Stevens Game Development Club
-    dates: May 2026 - December 2026
+    place: Stevens Game Dev Club
+    dates: May 2026 - Dec 2026
     description: Trez
 
   - title: Art Director
     logo: arcadia.png
     place: Arcadia Collective Games
-    dates: October 2025 - August 2026
+    dates: Oct 2025 - Aug 2026
     description: Art
 
 education:
-  - title: Bachelor of Science in Computer Science
+  - title: B.S. in Computer Science
     logo: sit3.png
     place: Stevens Institute of Technology
     dates: Class of 2029
