@@ -1,12 +1,18 @@
 experience:
   - title: Treasurer
-    logo: sit2.svg
+    logo: sit3.png
+    place: Name of club
+    dates: 2026 - present
+    description: What you do there.
+
+  - title: Treasurer
+    logo: squarelogo.png
     place: Name of club
     dates: 2026 - present
     description: What you do there.
 
 education:
   - title: Your degree
-    logo: sit2.svg
+    logo: arcadia.png
     place: Your school
     dates: Expected 2028
