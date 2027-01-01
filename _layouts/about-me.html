@@ -17,6 +17,22 @@ layout: default
         <h1 class="card-title">About</h1>
         {{ content }}
       </div>
+            {% if site.data.about.experience %}
+      <div class="card page-card">
+        <h1 class="card-title">Experience</h1>
+        {% for e in site.data.about.experience %}
+        <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if site.data.about.education %}
+      <div class="card page-card">
+        <h1 class="card-title">Education</h1>
+        {% for e in site.data.about.education %}
+        <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+        {% endfor %}
+      </div>
+      {% endif %}
     </div>
   </div>
 </div>
