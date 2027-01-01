@@ -1,10 +1,12 @@
 experience:
   - title: Treasurer
+    logo: mit.png
     place: Name of club
     dates: 2026 - present
     description: What you do there.
 
 education:
   - title: Your degree
+    logo: mit.png
     place: Your school
     dates: Expected 2028
