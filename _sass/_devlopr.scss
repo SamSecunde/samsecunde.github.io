@@ -1244,6 +1244,7 @@ footer {
 .contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 16px; }
 .contacts a { display: inline-flex; align-items: center; gap: 8px; color: var(--social-link-color); }
 .contacts img { width: 1.1em; height: 1.1em; }
+#profile-card .contacts { display: grid; justify-content: center; }
 .powered { margin-left: auto; padding-right: 8px; text-align: right; line-height: 1.15; font-weight: normal; }
 .powered span { display: block; font-size: 0.75rem; color: var(--nav-link-color); }
 .powered strong { display: block; font-size: 0.95rem; font-weight: normal; color: #3fb950; } //prev #ff7601
