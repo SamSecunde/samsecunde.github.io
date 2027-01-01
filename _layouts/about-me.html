@@ -21,7 +21,10 @@ layout: default
       <div class="card page-card">
         <h1 class="card-title">Experience</h1>
         {% for e in site.data.about.experience %}
-        <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+                <div class="entry" style="display: flex; gap: 16px; align-items: flex-start;">
+          {% if e.logo %}<img src="{{ '/assets/img/' | append: e.logo | relative_url }}" alt="" style="width: 70px; height: 70px; object-fit: contain;">{% endif %}
+          <div><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+        </div>
         {% endfor %}
       </div>
       {% endif %}
@@ -29,7 +32,10 @@ layout: default
       <div class="card page-card">
         <h1 class="card-title">Education</h1>
         {% for e in site.data.about.education %}
-        <div class="entry"><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+                <div class="entry" style="display: flex; gap: 16px; align-items: flex-start;">
+          {% if e.logo %}<img src="{{ '/assets/img/' | append: e.logo | relative_url }}" alt="" style="width: 70px; height: 70px; object-fit: contain;">{% endif %}
+          <div><h4>{{ e.title }}</h4><h6>{{ e.place }}{% if e.dates %} | {{ e.dates }}{% endif %}</h6><p>{{ e.description }}</p></div>
+        </div>
         {% endfor %}
       </div>
       {% endif %}
