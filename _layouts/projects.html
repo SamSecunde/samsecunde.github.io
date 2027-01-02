@@ -8,7 +8,7 @@ layout: default
     <div class="row">
       {% if p.image %}
       <div class="col-md-5">
-        <img class="project-shot" src="{{ '/assets/img/projects/' | append: p.image | relative_url }}" alt="{{ p.title }}">
+        <img class="project-shot" src="{{ '/assets/img/' | append: p.image | relative_url }}" alt="{{ p.title }}">
       </div>
       {% endif %}
       <div class="col-md">
