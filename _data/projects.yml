@@ -9,13 +9,13 @@
   image: motherboard1.jpg
 
 - title: CyberBomb
-  description: This was my submission for SGDC's Game Jam Eta. We had 48 hours and the theme was "Current". Cyberbomb is a first person melee hoarde fighter where your goal is to quickly destroy a motherboard before the system expels you. Programming the game included experimentation into physics processing and entity instantiation.
+  description: First person melee hoarde fighter where your goal is to quickly destroy a motherboard before the system expels you. Programming the game included experimentation into physics processing and entity instantiation. Submitted to SGDC's 48-hour Game Jam Eta. Theme- "Current"
   link: https://samdev29.itch.io/cyberbomb
   link_text: Play on itch.io
   image: motherboard1.jpg
 
 - title: Overclocked and Loaded
-  description: This was my submission for SGDC's Game Jam Theta. We had 7 days and the theme was "Upgrade". Overclocked and Loaded is a first person shooter robo boss rush where fighting the machine will upgrade your character. Programming the game included experimentation into linear interpolation and probability.
+  description: FPS robo boss rush where fighting the machine will upgrade your character. Programming the game included experimentation into linear interpolation and probability. Submitted to SGDC's 7-day Game Jam Theta. Theme- "Upgrade"
   link: https://samdev29.itch.io/overclocked-and-loaded
   link_text: Play on itch.io
   image: motherboard1.jpg
