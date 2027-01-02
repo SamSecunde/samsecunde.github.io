@@ -5,20 +5,20 @@
 - title: The CyberPowerUnleashed Datapath
   description: We were asked the question "How do you create a CPU datapath with 16 bit instructions, pipelining, hazard detection, branching instructions, and user accessibility in mind?". CyberPowerUnleashed was our answer.
   link: https://github.com/SamSecunde/The-CyberPowerUnleashed-Datapath
-  link_text: Download and test through github
-  image: motherboard1.jpg
+  link_text: View and Test through github
+  image: DatapathProject.jpg
 
 - title: CyberBomb
   description: First person melee hoarde fighter where your goal is to quickly destroy a motherboard before the system expels you. Programming the game included experimentation into physics processing and entity instantiation. Submitted to SGDC's 48-hour Game Jam Eta. Theme- "Current"
   link: https://samdev29.itch.io/cyberbomb
   link_text: Play on itch.io
-  image: motherboard1.jpg
+  image: CyberbombProject.jpg
 
 - title: Overclocked and Loaded
   description: FPS robot boss rush where you get upgraded by fighting The Machine. Programming the game included experimentation into linear interpolation and probability. Submitted to SGDC's 7-day Game Jam Theta. Theme- "Upgrade"
   link: https://samdev29.itch.io/overclocked-and-loaded
   link_text: Play on itch.io
-  image: motherboard.jpg
+  image: OverclockedProject.jpg
 
 #- title: Applications of Linear Algebra
 #  description: Add a short description of the game here.
