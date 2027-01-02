@@ -20,14 +20,14 @@
   link_text: Play on itch.io
   image: motherboard.jpg
 
-- title: Applications of Linear Algebra
-  description: Add a short description of the game here.
-  link: https://github.com/SamSecunde/Applications-of-Linear-Algebra
-  link_text: View my projects on github
-  image: motherboard.jpg
+#- title: Applications of Linear Algebra
+#  description: Add a short description of the game here.
+#  link: https://github.com/SamSecunde/Applications-of-Linear-Algebra
+#  link_text: View my projects on github
+#  image: motherboard.jpg
 
-- title: Takedown Protocol Art
-  description: Add a short description of the game here.
-  link: https://github.com/SamSecunde/Takedown-Protocol-Art
-  link_text: View my art on github
-  image: motherboard.jpg
+#- title: Takedown Protocol Art
+#  description: Add a short description of the game here.
+#  link: https://github.com/SamSecunde/Takedown-Protocol-Art
+#  link_text: View my art on github
+#  image: motherboard.jpg
