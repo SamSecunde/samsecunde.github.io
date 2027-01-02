@@ -4,8 +4,8 @@
 
 - title: The CyberPowerUnleashed Datapath
   description: Add a short description of the game here.
-  link: https://samdev29.itch.io/cyberbomb
-  link_text: Play on itch.io
+  link: https://github.com/SamSecunde/The-CyberPowerUnleashed-Datapath
+  link_text: Download and test through github
   image: mit.png
 
 - title: CyberBomb
@@ -22,12 +22,12 @@
 
 - title: Applications of Linear Algebra
   description: Add a short description of the game here.
-  link: https://samdev29.itch.io/cyberbomb
-  link_text: Play on itch.io
+  link: https://github.com/SamSecunde/Applications-of-Linear-Algebra
+  link_text: View my projects on github
   image: mit.png
 
 - title: Takedown Protocol Art
   description: Add a short description of the game here.
-  link: https://samdev29.itch.io/cyberbomb
-  link_text: Play on itch.io
+  link: https://github.com/SamSecunde/Takedown-Protocol-Art
+  link_text: View my art on github
   image: mit.png
